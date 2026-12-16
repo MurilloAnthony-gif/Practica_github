@@ -1,0 +1,2 @@
+hola mundo
+Practica de la actividad informe git
